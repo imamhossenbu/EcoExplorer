@@ -1,4 +1,32 @@
-# Eco-Adventure Experiences
+<div align="center">
+
+<img src="docs/images/cover.webp" width="100%" alt="EcoExplorer screenshots">
+
+# EcoExplorer
+
+**Eco-friendly treks, dives and safaris in one place**
+
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/daisyUI-1AD1A5?style=flat-square&logo=daisyui&logoColor=black" alt="daisyUI">
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" alt="Firebase">
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
+
+<a href="https://ecoexplorer-b10-09.netlify.app/"><b>Live site</b></a>
+
+</div>
+
+---
+
+## Screenshots
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/screen-1.webp" alt="Adventure listings"><br><sub>Adventure listings</sub></td>
+<td width="50%"><img src="docs/images/screen-2.webp" alt="Why travel this way"><br><sub>Why travel this way</sub></td>
+</tr>
+</table>
 
 ## Project Overview
 
